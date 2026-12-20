@@ -72,15 +72,6 @@
 
 식당은 그동안 학생 의견을 종이에 직접 받거나, 인스타그램 프로필 링크에 걸어 둔 구글 폼으로 받아 왔습니다. 이걸 JBOB에서 꼭 받고 싶다고 식당에서 먼저 요청해 와서 도입한 기능입니다. 이제 식당은 메뉴별 반응과 학생이 먹고 싶은 메뉴를 끼니마다 모아 보고, 학생들의 의견을 리포트로 저장할 수 있습니다.
 
-### 1호관 요청으로 넣은 다국어
-
-영어·중국어·일본어 지원도 1호관에서 요청해서 도입했습니다. 메뉴 이름은 AI로 번역하고, 한국어 발음과 어떤 음식인지 짧은 설명을 같이 보여 줍니다. '1호관'처럼 학생들이 부르는 식당 이름은 번역이 흔들리지 않게 따로 고정했습니다.
-
-<p align="center">
-  <img src="images/i18n-en.jpg" alt="영어로 본 학생 오늘 화면: 1호관 메뉴 영어 이름과 한국어 발음" width="320"><br>
-  <sub>영어로 본 오늘 화면. "Fresh Potato Fries (Saeng Gamja Twigim)"처럼 번역과 한국어 발음을 같이 보여 줍니다.</sub>
-</p>
-
 ### GA · Clarity 화면
 
 <table>
@@ -102,10 +93,10 @@
 | <img src="images/student-home.jpg" width="200"> | <img src="images/student-detail.jpg" width="200"> | <img src="images/student-week.jpg" width="200"> | <img src="images/student-ask.jpg" width="200"> |
 | 지금 여는 식당 중 사진을 가장 먼저 업데이트 한 식당을 상단에 배치(배식 사진과 메뉴) | 끼니별 사진·메뉴·품절, 평가하기 | 이번 주·다음 주 메뉴, 쉬는 날 안내 | 하루 2번 AI에게 학식 질문 |
 
-| 식당 룰렛 | 메뉴 평가 | AI 앱에서 JBOB 쓰기 |
-|:---:|:---:|:---:|
-| <img src="images/student-roulette.jpg" width="200"> | <img src="images/student-rate.jpg" width="200"> | <img src="images/student-guide.jpg" width="200"> |
-| 지금 여는 식당 중 하나를 무작위로 | 메뉴마다 좋아요·아쉬워요 | Claude·ChatGPT에 JBOB 연결 |
+| 식당 룰렛 | 메뉴 평가 | AI 앱에서 JBOB 쓰기 | 영어 화면 |
+|:---:|:---:|:---:|:---:|
+| <img src="images/student-roulette.jpg" width="200"> | <img src="images/student-rate.jpg" width="200"> | <img src="images/student-guide.jpg" width="200"> | <img src="images/i18n-en.jpg" width="200"> |
+| 지금 여는 식당 중 하나를 무작위로 | 메뉴마다 좋아요·아쉬워요 | Claude·ChatGPT에 JBOB 연결 | 1호관 요청으로 영·중·일 지원, 메뉴 번역과 한국어 발음 |
 
 ### 식당 (대표 폰)
 
