@@ -3,31 +3,95 @@
 </p>
 
 <p align="center">
-  <b>제주대 학생식당 네 곳의 오늘 메뉴, 품절, 대체 메뉴를 한 화면에서.</b><br>
-  식당이 직접 올리고, 학생은 앱이나 평소 쓰는 AI에게 물어봅니다.
+  <b>제주대 학생식당 4곳의 오늘 메뉴와 품절 여부를 출발 전, 줄 서기 전 확인하는 서비스</b><br>
+  메뉴와 품절은 식당이 직접 관리하기 때문에, 학생은 웹이나 Claude·ChatGPT에서 쉽게 확인할 수 있습니다.
 </p>
 
 <p align="center">
-  <a href="https://jbob-rose.vercel.app"><b>JBOB 열기 →</b></a>
+  <a href="https://www.jbob.site"><b>jbob.site</b></a>
+  &nbsp;·&nbsp; 2026.12.15 공개 &nbsp;·&nbsp; 첫 6일 사용자 552명
 </p>
 
 ---
 
-## 우리가 정의한 '본 적 없는'
+## 문제 정의
 
-> **식당 안에서만 알던 실시간 품절을, 학생이 줄을 서기 전에 앱과 AI 대화 어디서든 처음으로 본다.**
-> <sub>(초안. 팀에서 확정한 문장으로 바꾸기)</sub>
+> 식당 안에서만 알던 품절 정보를, 학생이 줄을 서기 전에 웹이나 AI 대화에서 처음 볼 수 있게 했습니다.
 
-제주대에는 학생식당이 네 곳(교수회관, 학생생활관 6호관, 1호관, 학생회관 백두관) 있지만, 메뉴는 식당마다 다른 곳에 올라오고 **품절은 어디에도 알려지지 않습니다.**
-줄을 서서 키오스크 앞에 가서야 먹고 싶던 메뉴가 떨어진 걸 알게 되고, 대체 메뉴가 뭔지는 식당에 가 봐야 압니다.
-학생도, 식당 밖의 누구도 **본 적 없는 정보**였습니다.
+제주대 학생식당은 현재 교수회관, 학생생활관 6호관·1호관, 학생회관 백두관 4곳이 운영중 입니다. 식당마다 학생이 미리 알 수 있는 정보가 달라 정작 식당에 가기 전에 궁금한 건 알 수 없었습니다.
+
+<table>
+  <tr>
+    <td width="45%"><img src="images/soldout-sign.jpg" alt="배식대에 꺼내 두는 품절·대체 메뉴 안내판"></td>
+    <td>
+
+- **품절**: 메뉴가 떨어지면 배식대에 "금일 준비한 ○○ 품절되어 △△로 대체하여 제공드립니다" 안내판을 꺼내 둡니다. 품절 여부와 대체 메뉴는 식당에 와서 이 안내판을 봐야만 알 수 있었습니다.
+
+- **배식 사진**: 메뉴 이름은 미리 알 수 있어도, 실제로 식판에 어떻게 나오는지는 따로 찾아야 했습니다. 1호관·6호관은 식당 인스타그램에만 사진이 올라오고, 백두관은 키오스크 앞에 가야 볼 수 있었습니다.
+
+- **흩어진 정보**: 식당 4곳의 메뉴가 올라오는 곳이 제각각이라, 어디서 먹을지 고르려면 여러 곳을 돌아봐야 했습니다.
+
+<sub>왼쪽: 식당 배식대에서 쓰던 품절 안내판</sub>
+    </td>
+  </tr>
+</table>
 
 | 본 적 없던 것 | JBOB에서 |
 |---|---|
 | 식당 안에서만 알던 품절·대체 메뉴 | 식당이 대표 폰에서 버튼 한 번으로 올리고, 학생 화면·채팅·AI 앱 답변에 바로 반영 |
-| 종이 식단표와 벽에 붙은 메뉴판 | 식당은 사진만 찍어 올리면 AI가 날짜·끼니별로 읽어 메뉴 초안을 만듦 |
-| 학식을 '앱을 열어서' 찾는 방식 | 평소 쓰는 Claude·ChatGPT에 JBOB을 연결해 대화 속에서 묻고, Claude에서는 답이 JBOB 카드로 보임 (MCP) |
-| 식당에 닿지 않던 학생의 한마디 | 메뉴별 평가·의견이 운영진 확인을 거쳐 식당 리포트로 전달 |
+| 인스타그램이나 키오스크에서만 보던 배식 사진 | 식당이 그날 찍어 올리면 오늘 화면과 식당 상세에 바로 표시, 푸시 알림도 발송 |
+| 종이 식단표와 벽에 붙은 메뉴판 | 식당은 사진만 찍어 올리면 AI가 날짜·끼니별로 읽어 메뉴 초안을 만들어 채워줌 |
+| 학식을 '앱을 열어서' 찾는 방식 | 홈 화면 바로가기 추가를 통해 앱처럼 활용 가능함(PWA)과 동시에, 평소 쓰는 Claude·ChatGPT에 JBOB을 연결해 대화 속에서 JBOB 카드로 확인 가능 (MCP) |
+| 식당에 닿지 않던 학생의 한마디 | 메뉴별 평가·의견이 JBOB 운영팀의 확인을 거쳐 식당 리포트로 전달 |
+
+## 운영 결과
+
+2026년 12월 15일에 공개하고 에브리타임·인스타그램에 알렸습니다. 아래는 12월 15일~20일 수치입니다.
+
+| 지표 | 값 | 출처 |
+|---|---|---|
+| 활성 사용자 | **552명** | GA4 |
+| 세션 / 페이지 조회 | 1,007회 / 5,441회 | GA4 |
+| 참여 세션 비율 | 93% | GA4 |
+| 사용자당 평균 참여 시간 | 1분 4초 | GA4 |
+| 다시 방문한 사용자의 세션 | 38% | Clarity |
+| 분노 클릭(같은 곳 연타) | 0% | Clarity |
+| LCP / 성능 점수 | 1.7초 / 88점 | Clarity |
+
+- **유입**: 직접 방문 66%, 에브리타임 등 외부 링크 15%, 인스타그램 10%, 검색 8%.
+- **많이 본 화면**: 오늘(55%) 다음이 주간 메뉴(15%)였습니다. 주간 메뉴는 머무는 시간도 47초로 가장 길었고, 홈 히트맵에서도 하단 '주간 메뉴' 탭이 가장 많이 눌렸습니다(64회). 오늘 메뉴만큼 이번 주 식단을 미리 보려는 수요가 컸습니다.
+- **식당별 관심**: 식당 상세 조회는 1호관(387) > 6호관(243) > 백두관(110) > 교수회관(97) 순이었습니다.
+
+### 첫 학생 의견
+
+공개 사흘째인 12월 17일, 메뉴 평가와 함께 첫 의견이 들어왔습니다. 학생이 메뉴마다 좋아요·아쉬워요를 누르고 하고 싶은 말을 남기면, 운영진 확인을 거쳐 식당 화면에 이렇게 전달됩니다.
+
+<p align="center">
+  <img src="images/first-review.jpg" alt="식당 화면에 전달된 첫 학생 의견: 메뉴별 좋아요·아쉬워요와 감사 인사" width="520">
+</p>
+
+식당은 그동안 학생 의견을 종이에 직접 받거나, 인스타그램 프로필 링크에 걸어 둔 구글 폼으로 받아 왔습니다. 이걸 JBOB에서 꼭 받고 싶다고 식당에서 먼저 요청해 와서 도입한 기능입니다. 이제 식당은 메뉴별 반응과 학생이 먹고 싶은 메뉴를 끼니마다 모아 보고, 학생들의 의견을 리포트로 저장할 수 있습니다.
+
+### 1호관 요청으로 넣은 다국어
+
+영어·중국어·일본어 지원도 1호관에서 요청해서 도입했습니다. 메뉴 이름은 AI로 번역하고, 한국어 발음과 어떤 음식인지 짧은 설명을 같이 보여 줍니다. '1호관'처럼 학생들이 부르는 식당 이름은 번역이 흔들리지 않게 따로 고정했습니다.
+
+<p align="center">
+  <img src="images/i18n-en.jpg" alt="영어로 본 학생 오늘 화면: 1호관 메뉴 영어 이름과 한국어 발음" width="320"><br>
+  <sub>영어로 본 오늘 화면. "Fresh Potato Fries (Saeng Gamja Twigim)"처럼 번역과 한국어 발음을 같이 보여 줍니다.</sub>
+</p>
+
+### GA · Clarity 화면
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/ga-pages.jpg" alt="GA4 페이지별 조회수와 활성 사용자"><br><sub>GA4 · 화면별 조회수 (12.15~12.20)</sub></td>
+    <td width="50%"><img src="images/clarity-dashboard.jpg" alt="Clarity 대시보드: 세션, 스크롤 깊이, 분노 클릭"><br><sub>Clarity · 최근 7일 대시보드</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="images/clarity-heatmap.jpg" alt="Clarity 홈 화면 탭 히트맵"><br><sub>Clarity · 모바일 홈 화면 탭 히트맵. 상단 날짜·끼니 선택과 하단 '주간 메뉴'에 탭이 몰렸습니다.</sub></td>
+  </tr>
+</table>
 
 ## 화면
 
@@ -36,14 +100,14 @@
 | 오늘 | 식당 상세 | 주간 메뉴 | JBOB 채팅 |
 |:---:|:---:|:---:|:---:|
 | <img src="images/student-home.jpg" width="200"> | <img src="images/student-detail.jpg" width="200"> | <img src="images/student-week.jpg" width="200"> | <img src="images/student-ask.jpg" width="200"> |
-| 지금 여는 식당이 위로, 배식 사진과 메뉴 | 끼니별 사진·메뉴·품절, 평가하기 | 이번 주·다음 주 메뉴, 쉬는 날 안내 | 하루 2번 AI에게 학식 질문 |
+| 지금 여는 식당 중 사진을 가장 먼저 업데이트 한 식당을 상단에 배치(배식 사진과 메뉴) | 끼니별 사진·메뉴·품절, 평가하기 | 이번 주·다음 주 메뉴, 쉬는 날 안내 | 하루 2번 AI에게 학식 질문 |
 
 | 식당 룰렛 | 메뉴 평가 | AI 앱에서 JBOB 쓰기 |
 |:---:|:---:|:---:|
 | <img src="images/student-roulette.jpg" width="200"> | <img src="images/student-rate.jpg" width="200"> | <img src="images/student-guide.jpg" width="200"> |
-| 지금 여는 식당 중에서 골라 줘요 | 메뉴마다 좋아요·아쉬워요 | Claude·ChatGPT에 JBOB 연결 |
+| 지금 여는 식당 중 하나를 무작위로 | 메뉴마다 좋아요·아쉬워요 | Claude·ChatGPT에 JBOB 연결 |
 
-### 식당 (대표 폰 한 대)
+### 식당 (대표 폰)
 
 | 품절 | 오늘 메뉴 | 주간 식단표 | 학생 의견 |
 |:---:|:---:|:---:|:---:|
@@ -58,13 +122,13 @@
 
 - **실시간 품절과 대체 메뉴**: 식당이 품절 버튼을 누르면 학생 화면, 채팅, AI 앱 답변에 바로 반영됩니다.
 - **AI가 읽는 식단표**: 식당은 주간 식단표나 메뉴판 사진만 올리면 됩니다. AI가 날짜·끼니별로 읽어 초안을 만들고, 식당이 확인한 뒤 올립니다.
-- **JBOB 채팅**: 앱 안에서 "2시에 수업 끝나는데 점심 먹을 데 있어?"처럼 물어봅니다 (하루 2번).
+- **JBOB 채팅**: "2시에 수업 끝나는데 점심 먹을 데 있어?" 같은 질문에 지금 메뉴·품절·운영 시간을 근거로 답합니다. 하루 2번까지 쓸 수 있습니다.
 - **AI 앱 연결 (MCP)**: Claude, ChatGPT에 JBOB을 연결하면 평소 대화 중에 메뉴·품절을 묻고, 의견도 식당에 보낼 수 있습니다. Claude에서는 답이 JBOB 카드로 보입니다.
 - **평가와 리포트**: 학생 평가와 의견은 운영진이 확인한 뒤 식당에 전달되고, 식당은 끼니·메뉴별로 모아 보고 리포트를 PDF로 저장합니다.
-- **4개 언어**: 한국어, English, 中文, 日本語. 메뉴 이름은 AI가 번역하고 한국어 읽는 법을 함께 보여 줍니다.
-- **설치 없이 앱처럼**: 웹이지만 홈 화면에 추가해 앱처럼 쓰고, 고른 식당의 첫 배식 사진·품절·공지를 푸시 알림으로 받습니다.
+- **4개 언어**: 한국어, English, 中文, 日本語 (1호관 요청). 메뉴 이름은 AI로 번역하고 한국어 발음과 설명을 같이 표시합니다.
+- **PWA**: 홈 화면에 추가하면 앱처럼 열리고, 고른 식당의 첫 배식 사진·품절·공지를 푸시 알림으로 받습니다.
 
-## AI를 어떻게 썼나
+## AI 활용
 
 ### 만들 때
 
@@ -92,6 +156,11 @@
 [Azik-MCP](https://github.com/Azik-JJJfour/Azik-MCP)는 AI 앱이 JBOB을 부르는 **MCP 서버**입니다. 도구 `get_cafeterias`, `get_menu`, `send_feedback`를 내보내고 [MCP#7](https://github.com/Azik-JJJfour/Azik-MCP/pull/7), [MCP#8](https://github.com/Azik-JJJfour/Azik-MCP/pull/8), [MCP#9](https://github.com/Azik-JJJfour/Azik-MCP/pull/9),
 **MCP Apps**를 지원하는 Claude에서는 답이 글 대신 JBOB 카드(사진·품절·공지)로 보입니다 [FE#10](https://github.com/Azik-JJJfour/Azik-FE/pull/10), [MCP#12](https://github.com/Azik-JJJfour/Azik-MCP/pull/12).
 이 MCP 서버를 개발 중 디버깅 도구로도 써서, 1호관 간편식이 조식에 섞여 저장된 것을 찾아냈습니다 [BE#75](https://github.com/Azik-JJJfour/Azik-BE/pull/75).
+
+<p align="center">
+  <img src="images/mcp-claude.jpg" alt="Claude에서 1호관 점심 메뉴를 묻자 뜬 JBOB 카드: 배식 사진, 메뉴, 운영 시간" width="720"><br>
+  <sub>Claude에서 "1호관 점심 메뉴"라고 물으면 JBOB 카드로 배식 사진·메뉴·운영 시간이 뜨고, 품절 여부까지 답합니다.</sub>
+</p>
 
 ## 도전과 해결
 
@@ -154,35 +223,13 @@
 
 ## 구조
 
-```mermaid
-flowchart LR
-  S[학생<br>웹 · 홈 화면 앱] --> FE
-  O[식당 대표 폰] --> FE
-  AI[Claude · ChatGPT<br>AI 앱] -->|MCP| MCP
-
-  subgraph Vercel
-    FE[Azik-FE<br>React + Vite]
-  end
-
-  subgraph AWS EC2 · Docker
-    CADDY[Caddy<br>HTTPS] --> BE[Azik-BE<br>FastAPI]
-    CADDY --> MCP[Azik-MCP<br>MCP 서버]
-    MCP --> BE
-    BE --> DB[(PostgreSQL)]
-  end
-
-  FE -->|/api| CADDY
-  BE --> S3[(S3 + CloudFront<br>배식 사진)]
-  BE --> LLM[Claude · Gemini<br>식단표 읽기 · 채팅 · 의견 필터]
-  BE --> OPS[Discord · Google Sheets<br>운영진 의견 확인]
-  BE --> FCM[Firebase<br>푸시 알림]
-```
-
 | 저장소 | 하는 일 | 기술 |
 |---|---|---|
 | [**Azik-FE**](https://github.com/Azik-JJJfour/Azik-FE) | 학생·식당 웹 화면, Claude 대화 속 JBOB 카드 | React 19, Vite, TypeScript |
 | [**Azik-BE**](https://github.com/Azik-JJJfour/Azik-BE) | 메뉴·품절·의견 API, AI 연동, 운영 도구, 배포 | Python, FastAPI, PostgreSQL, Docker |
 | [**Azik-MCP**](https://github.com/Azik-JJJfour/Azik-MCP) | AI 앱이 JBOB을 부르는 MCP 서버 | Python MCP SDK (Streamable HTTP) |
+
+로컬 실행 방법과 환경 변수는 각 저장소 README에 있습니다.
 
 **운영**
 - `main`에 병합되면 자동 배포됩니다. 화면은 Vercel, 서버는 EC2가 1분마다 새 커밋을 확인해 테스트 → DB 백업 → 배포 → 디스코드 알림 순서로 올리고, 실패하면 이전 버전으로 되돌립니다.
@@ -190,8 +237,6 @@ flowchart LR
 - Google Analytics와 Microsoft Clarity로 어떤 화면을 많이 쓰는지 봅니다.
 
 ## 팀 JJJFOUR
-
-<sub>맡은 일은 PR 기록으로 정리한 초안 (팀에서 확인하기)</sub>
 
 | | 이름 | 맡은 일 |
 |:---:|---|---|
@@ -202,5 +247,5 @@ flowchart LR
 
 <p align="center">
   <img src="images/jebap-family.png" alt="식당마다 간판을 든 제밥이들" width="360"><br>
-  <sub>JBOB 캐릭터 제밥이. 식당마다 간판을 들고 있어요.</sub>
+  <sub>JBOB 캐릭터 제밥이</sub>
 </p>
