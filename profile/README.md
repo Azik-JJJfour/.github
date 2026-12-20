@@ -71,7 +71,7 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="images/onsite-baekdu.jpg" alt="백두관 담당자에게 JBOB 사용법을 교육하는 모습"><br><sub>백두관 담당자 교육</sub></td>
+    <td width="33%"><img src="images/onsite-baekdu-team.jpg" alt="백두관 담당자에게 JBOB 사용법을 교육하는 모습"><br><sub>백두관 담당자 교육</sub></td>
     <td width="33%"><img src="images/onsite-bldg6.jpg" alt="6호관에서 사용법 안내서를 보며 설명하는 모습"><br><sub>6호관 사용법 전달 미팅</sub></td>
     <td width="33%"><img src="images/onsite-bldg1.jpg" alt="1호관에 전달한 JBOB 사용 설명서"><br><sub>1호관 교육과 사용 설명서</sub></td>
   </tr>
