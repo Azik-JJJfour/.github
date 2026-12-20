@@ -130,6 +130,10 @@
 
 > 화면 설계와 디자인 시스템(컬러·아이콘·제밥이 캐릭터)은 [Figma JBOB 파일](https://www.figma.com/design/HWiG10GZgaE5vmyFFPnnLY/JBOB?node-id=70-1032)에 있습니다.
 
+<p align="center">
+  <img src="images/design-system.png" alt="Figma의 JBOB 디자인 시스템: 타이포그래피, 브랜드·그레이·시스템 컬러, 아이콘, 버튼·하단 내비·칩·입력·배지·토스트·헤더 컴포넌트와 상태, 제밥이 캐릭터, 그림자" width="600">
+</p>
+
 ### 학생
 
 | 오늘 | 식당 상세 | 주간 메뉴 | JBOB 채팅 |
