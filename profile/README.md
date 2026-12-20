@@ -316,6 +316,14 @@ AI는 잘못을 바로 인정했다. 이어서 사용자의 대안도 따져 보
 
 ## 구조
 
+### 서비스 아키텍처
+
+<p align="center">
+  <img src="images/architecture.png" alt="JBOB 서비스 아키텍처: 학생 웹(Vercel)과 식당 대표 폰, Claude·ChatGPT가 AWS EC2의 Caddy를 거쳐 FastAPI 백엔드·MCP 서버·PostgreSQL에 닿고, 사진은 S3·CloudFront, 알림은 Firebase·Discord·Google Sheets로 가며, main 병합 시 GitHub Actions와 EC2 cron으로 자동 배포되는 구조">
+</p>
+
+### 저장소
+
 | 저장소 | 하는 일 | 기술 |
 |---|---|---|
 | [**Azik-FE**](https://github.com/Azik-JJJfour/Azik-FE) | 학생·식당 웹 화면, Claude 대화 속 JBOB 카드 | React 19, Vite, TypeScript |
