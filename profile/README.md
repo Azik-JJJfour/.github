@@ -128,6 +128,8 @@
 
 ## 화면
 
+> 화면 설계와 디자인 시스템(컬러·아이콘·제밥이 캐릭터)은 [Figma JBOB 파일](https://www.figma.com/design/HWiG10GZgaE5vmyFFPnnLY/JBOB?node-id=70-1032)에 있습니다.
+
 ### 학생
 
 | 오늘 | 식당 상세 | 주간 메뉴 | JBOB 채팅 |
