@@ -91,12 +91,12 @@
 | 오늘 | 식당 상세 | 주간 메뉴 | JBOB 채팅 |
 |:---:|:---:|:---:|:---:|
 | <img src="images/student-home.jpg" width="200"> | <img src="images/student-detail.jpg" width="200"> | <img src="images/student-week.jpg" width="200"> | <img src="images/student-ask.jpg" width="200"> |
-| 지금 여는 식당 중 사진을 가장 먼저 업데이트 한 식당을 상단에 배치(배식 사진과 메뉴) | 끼니별 사진·메뉴·품절, 평가하기 | 이번 주·다음 주 메뉴, 쉬는 날 안내 | 하루 2번 AI에게 학식 질문 |
+| 사진이 먼저 올라온 식당이 위로 | 끼니별 사진·메뉴·품절, 평가하기 | 이번 주·다음 주 메뉴, 쉬는 날 안내 | 하루 2번 AI에게 학식 질문 |
 
 | 식당 룰렛 | 메뉴 평가 | AI 앱에서 JBOB 쓰기 | 영어 화면 |
 |:---:|:---:|:---:|:---:|
 | <img src="images/student-roulette.jpg" width="200"> | <img src="images/student-rate.jpg" width="200"> | <img src="images/student-guide.jpg" width="200"> | <img src="images/i18n-en.jpg" width="200"> |
-| 지금 여는 식당 중 하나를 무작위로 | 메뉴마다 좋아요·아쉬워요 | Claude·ChatGPT에 JBOB 연결 | 1호관 요청으로 영·중·일 지원, 메뉴 번역과 한국어 발음 |
+| 지금 여는 식당 중 하나를 무작위로 | 메뉴마다 좋아요·아쉬워요 | Claude·ChatGPT에 JBOB 연결 | 1호관 요청으로 영·중·일 지원 |
 
 ### 식당 (대표 폰)
 
@@ -105,7 +105,7 @@
 | <img src="images/owner-soldout.jpg" width="200"> | <img src="images/owner-menu.jpg" width="200"> | <img src="images/owner-week.jpg" width="200"> | <img src="images/owner-feedback.jpg" width="200"> |
 | 누르면 바로 품절, 대체 메뉴까지 | 배식 사진과 메뉴 확인 | 식단표 사진을 올리면 AI가 읽어 채움 | 오늘·최근 7일 평가와 리포트 |
 
-### 넓은 화면
+### 웹 화면
 
 <img src="images/web-home.jpg" alt="노트북에서 본 JBOB 오늘 화면">
 
