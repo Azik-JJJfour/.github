@@ -105,7 +105,7 @@
 | <img src="images/owner-soldout.jpg" width="200"> | <img src="images/owner-menu.jpg" width="200"> | <img src="images/owner-week.jpg" width="200"> | <img src="images/owner-feedback.jpg" width="200"> |
 | 누르면 바로 품절, 대체 메뉴까지 | 배식 사진과 메뉴 확인 | 식단표 사진을 올리면 AI가 읽어 채움 | 오늘·최근 7일 평가와 리포트 |
 
-### 넓은 화면
+### 웹 화면
 
 <img src="images/web-home.jpg" alt="노트북에서 본 JBOB 오늘 화면">
 
