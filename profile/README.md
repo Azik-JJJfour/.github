@@ -379,8 +379,3 @@ AI는 잘못을 바로 인정했다. 이어서 사용자의 대안도 따져 보
 | <img src="https://github.com/2sseul.png" width="64"> | [@2sseul](https://github.com/2sseul) | MCP 서버, AWS 배포·CI/CD, 식단표 OCR·Claude 전환, 다국어, GA·Clarity, 디스코드·푸시 알림 |
 | <img src="https://github.com/Ioveyou-creator.png" width="64"> | [@Ioveyou-creator](https://github.com/Ioveyou-creator) | 프론트엔드 초기 세팅, 홈 화면 추가·채팅 입력 UX, 식당 요청 기능, 시트 정리 |
 | <img src="https://github.com/munho-kang.png" width="64"> | [@munho-kang](https://github.com/munho-kang) | API 명세·DB 설계, Gemini 연동, 봇 확인, 배포 롤백, 평가 수정 열쇠, 의견 리포트 |
-
-<p align="center">
-  <img src="images/jebap-family.png" alt="식당마다 간판을 든 제밥이들" width="360"><br>
-  <sub>JBOB 캐릭터 제밥이</sub>
-</p>
