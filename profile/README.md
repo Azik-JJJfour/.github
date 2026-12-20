@@ -109,6 +109,15 @@
 
 <img src="images/web-home.jpg" alt="노트북에서 본 JBOB 오늘 화면">
 
+### 사용 설명서
+
+학생용 1부와, 식당마다 화면과 운영 방식이 달라 식당별로 따로 만든 4부를 전달했습니다. 표지를 누르면 PDF가 열립니다.
+
+| 학생 | 1호관 | 6호관 | 교수회관 | 백두관 |
+|:---:|:---:|:---:|:---:|:---:|
+| <a href="https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-student.pdf"><img src="images/manual-student.jpg" alt="JBOB 사용 설명서 학생용 표지" width="150"></a> | <a href="https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-hall1.pdf"><img src="images/manual-hall1.jpg" alt="JBOB 사용 설명서 1호관 식당용 표지" width="150"></a> | <a href="https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-hall6.pdf"><img src="images/manual-hall6.jpg" alt="JBOB 사용 설명서 6호관 식당용 표지" width="150"></a> | <a href="https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-faculty.pdf"><img src="images/manual-faculty.jpg" alt="JBOB 사용 설명서 교수회관 식당용 표지" width="150"></a> | <a href="https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-baekdu.pdf"><img src="images/manual-baekdu.jpg" alt="JBOB 사용 설명서 백두관 식당용 표지" width="150"></a> |
+| [PDF 보기](https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-student.pdf) | [PDF 보기](https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-hall1.pdf) | [PDF 보기](https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-hall6.pdf) | [PDF 보기](https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-faculty.pdf) | [PDF 보기](https://github.com/Azik-JJJfour/.github/blob/main/profile/manuals/manual-baekdu.pdf) |
+
 ## 주요 기능
 
 - **실시간 품절과 대체 메뉴**: 식당이 품절 버튼을 누르면 학생 화면, 채팅, AI 앱 답변에 바로 반영됩니다.
@@ -151,6 +160,28 @@
 <p align="center">
   <img src="images/mcp-claude.jpg" alt="Claude에서 1호관 점심 메뉴를 묻자 뜬 JBOB 카드: 배식 사진, 메뉴, 운영 시간" width="720"><br>
   <sub>Claude에서 "1호관 점심 메뉴"라고 물으면 JBOB 카드로 배식 사진·메뉴·운영 시간이 뜨고, 품절 여부까지 답합니다.</sub>
+</p>
+
+### 우리가 쓴 스킬 (Skill)
+
+스킬은 Claude Code에게 주는 **작업 설명서**입니다. 설명서가 있으면 AI가 매번 같은 순서, 같은 기준으로 일합니다.
+
+#### 1. superpowers: 만들기 전에 정하고, 계획하고, 나눠서 만든다
+
+학교 홈페이지의 식단표를 하루 두 번 자동으로 가져오는 기능 [BE#93](https://github.com/Azik-JJJfour/Azik-BE/issues/93)을 만들 때 썼습니다. 바로 코드를 쓰지 않고 대화로 요구사항을 정리(`brainstorming`)한 뒤, 설계서(`specs`)와 작업 계획서(`plans`)를 먼저 남기고(`writing-plans`), 계획서의 순서대로 나눠서 구현·테스트했습니다(`subagent-driven-development`).
+
+<p align="center">
+  <img src="images/skill-superpowers.png" alt="Azik-BE docs/superpowers 폴더: plans와 specs에 각각 2026-12-18-weekly-menu-import 문서가 있다"><br>
+  <sub>스킬이 남긴 문서 두 장. 집을 짓기 전의 설계도(specs)와 공정표(plans)에 해당합니다.</sub>
+</p>
+
+#### 2. problem-report: 앱을 직접 써 보고 불편한 점을 사진 보고서로 만든다 (직접 만든 스킬)
+
+[munho-kang/problem-report](https://github.com/munho-kang/problem-report)는 팀이 직접 만들어 공개한 스킬입니다. "불편한 점 조사해줘"라고 하면 AI가 앱을 휴대폰 크기로 직접 써 보고, 불편한 곳에 빨간 번호를 얹은 보고서를 만듭니다. JBOB에 써서 사진과 함께 14가지, 사진 없이 19가지 불편을 찾았고, 보고서의 4번·5번을 할 일로 옮겨 그날 밤 고쳤습니다 [FE#274](https://github.com/Azik-JJJfour/Azik-FE/issues/274) → [FE#275](https://github.com/Azik-JJJfour/Azik-FE/pull/275), [FE#276](https://github.com/Azik-JJJfour/Azik-FE/issues/276) → [FE#277](https://github.com/Azik-JJJfour/Azik-FE/pull/277).
+
+<p align="center">
+  <img src="images/skill-problem-report.jpg" alt="problem-report 보고서의 4번 불편 '메뉴를 다시 올리면 품절 표시가 전부 풀린다': 식당 화면 세 장에 빨간 번호 1~4를 달고, 오른쪽에 번호별 설명과 고칠 방향, 코드 위치를 붙였다" width="720"><br>
+  <sub>보고서의 4번 "메뉴를 다시 올리면 품절 표시가 전부 풀린다". 누르는 순서대로 화면을 놓고 빨간 번호로 짚은 뒤, 고칠 방향과 코드 위치까지 붙입니다.</sub>
 </p>
 
 ## 도전과 해결
