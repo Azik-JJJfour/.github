@@ -246,6 +246,10 @@ JBOB의 핵심 기능은 이 세 가지입니다.
 
 #### 1. superpowers: 만들기 전에 정하고, 계획하고, 나눠서 만든다
 
+<p align="center">
+  <img src="images/skill-superpowers-repo.jpg" alt="GitHub obra/superpowers 저장소 화면: 별 34만 1천 개, 포크 3만 4백 개, 최신 버전 v7.1.0" width="720">
+</p>
+
 학교 홈페이지의 식단표를 하루 두 번 자동으로 가져오는 기능 [BE#93](https://github.com/Azik-JJJfour/Azik-BE/issues/93)을 만들 때 썼습니다.
 
 바로 코드를 쓰지 않고 대화로 요구사항을 정리(`brainstorming`)한 뒤, 설계서(`specs`)와 작업 계획서(`plans`)를 먼저 남기고(`writing-plans`), 계획서의 순서대로 나눠서 구현·테스트했습니다(`subagent-driven-development`).
@@ -258,6 +262,10 @@ JBOB의 핵심 기능은 이 세 가지입니다.
 #### 2. problem-report: 앱을 직접 써 보고 불편한 점을 사진 보고서로 만든다 (직접 만든 스킬)
 
 [munho-kang/problem-report](https://github.com/munho-kang/problem-report)는 팀이 직접 만들어 공개한 스킬입니다.
+
+<p align="center">
+  <img src="images/skill-problem-report-repo.jpg" alt="GitHub munho-kang/problem-report 저장소 화면: SKILL.md, embed_images.py, example.html 파일과 JBOB 불편한 점 조사 보고서 미리보기" width="720">
+</p>
 
 "불편한 점 조사해줘"라고 하면 AI가 앱을 휴대폰 크기로 직접 써 보고, 불편한 곳에 빨간 번호를 얹은 보고서를 만듭니다.
 
