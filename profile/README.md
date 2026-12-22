@@ -242,24 +242,30 @@ JBOB의 핵심 기능은 이 세 가지입니다.
 
 ### 우리가 쓴 스킬 (Skill)
 
-스킬은 Claude Code에게 주는 **작업 설명서**입니다. 설명서가 있으면 AI가 매번 같은 순서, 같은 기준으로 일합니다.
+#### 사용한 스킬
 
-#### 1. superpowers: 만들기 전에 정하고, 계획하고, 나눠서 만든다
+| 스킬 | 설명 |
+|---|---|
+| [superpowers](https://github.com/obra/superpowers) | 바로 코드를 쓰지 않고 요구사항 정리 → 설계 → 계획 → 구현·테스트 순서로 일하게 함 |
+| ponytail | 꼭 필요한 만큼만 고쳐 코드를 짧고 단순하게 유지 |
+| [problem-report](https://github.com/munho-kang/problem-report) | 앱을 직접 써 보고 불편한 점을 사진 보고서로 정리 (직접 만든 스킬) |
+| ui-ux-pro-max | 정보 위계·색 대비 같은 화면 디자인 규칙 검토 |
+| impeccable | 화면의 배치·글꼴·색·문구를 점검하고 다듬기 |
+| claude-api | Claude API·SDK의 최신 사용법 확인 |
+| dataviz | 그래프와 통계 화면을 읽기 쉽게 설계 |
+| claude-in-chrome | 크롬 브라우저를 직접 조작해 화면 확인과 웹사이트 작업 |
+| computer-use | 화면을 보며 컴퓨터의 앱을 직접 조작 |
+| pdf | PDF 파일 읽기와 만들기 |
+| google-workspace | 구글 문서·시트·슬라이드 만들기와 수정 |
 
-<p align="center">
-  <img src="images/skill-superpowers-repo.jpg" alt="GitHub obra/superpowers 저장소 화면: 별 34만 1천 개, 포크 3만 4백 개, 최신 버전 v7.1.0" width="720">
-</p>
-
-학교 홈페이지의 식단표를 하루 두 번 자동으로 가져오는 기능 [BE#93](https://github.com/Azik-JJJfour/Azik-BE/issues/93)을 만들 때 썼습니다.
-
-바로 코드를 쓰지 않고 대화로 요구사항을 정리(`brainstorming`)한 뒤, 설계서(`specs`)와 작업 계획서(`plans`)를 먼저 남기고(`writing-plans`), 계획서의 순서대로 나눠서 구현·테스트했습니다(`subagent-driven-development`).
+아래는 학교 홈페이지의 식단표를 하루 두 번 자동으로 가져오는 기능 [BE#93](https://github.com/Azik-JJJfour/Azik-BE/issues/93)을 만들 때 superpowers가 남긴 설계서(`specs`)와 작업 계획서(`plans`)입니다.
 
 <p align="center">
   <img src="images/skill-superpowers.png" alt="Azik-BE docs/superpowers 폴더: plans와 specs에 각각 2026-12-18-weekly-menu-import 문서가 있다"><br>
   <sub>스킬이 남긴 문서 두 장. 집을 짓기 전의 설계도(specs)와 공정표(plans)에 해당합니다.</sub>
 </p>
 
-#### 2. problem-report: 앱을 직접 써 보고 불편한 점을 사진 보고서로 만든다 (직접 만든 스킬)
+#### problem-report: 앱을 직접 써 보고 불편한 점을 사진 보고서로 만든다 (직접 만든 스킬)
 
 [munho-kang/problem-report](https://github.com/munho-kang/problem-report)는 팀이 직접 만들어 공개한 스킬입니다.
 
